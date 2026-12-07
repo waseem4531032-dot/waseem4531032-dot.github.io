@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waseem4531032-dot.github.io/sitemap.xml
